@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T08:44:45Z",
+  "generated_at": "2026-12-16T08:48:17Z",
   "installation_id": "9ea109ec-cea7-40bd-995f-a4d165e1754d",
   "integrity_flags": [],
-  "log_head_hash": "6ce5f7d9e0e5d9ef479d13b4522819c2933994b3d52c3b9d72d6e4ea4ed23dee",
-  "log_head_seq": 31,
-  "previous_commit": "7f1e4dd394097a7adf039c679dc25526bcb984c8",
-  "previous_snapshot_hash": "2fbe4e4b1722ead80de54b3af0af707014f4135dfa5ec7b6b6697e24db411dbd",
+  "log_head_hash": "80af1042c48bc24ceed5c2e2fa692d5cdd4f62b09c9f3517447b163ff9877ae0",
+  "log_head_seq": 34,
+  "previous_commit": "2a9e81ca9c99d9d005057a7fa13bc2cc7c85bf51",
+  "previous_snapshot_hash": "0c2c5be9ff45ad29594f8355e6e5fe1639728ceedafeae522e6628d0c0338e82",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "6e90d5e8-79c8-4738-a2aa-a5c0350e7981",
+  "snapshot_id": "f5e97b14-e419-46df-9b70-4ec9fce98cf3",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -188,13 +188,16 @@
           },
           {
             "activity_id": "m2-fix-window",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 2,
+            "best_score": {
+              "max": 2,
+              "score": 2
+            },
+            "passed": true
           },
           {
             "activity_id": "m2-max-sum-k",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 3,
               "score": 3
@@ -244,7 +247,7 @@
             "passed": true
           }
         ],
-        "activities_passed": 7,
+        "activities_passed": 8,
         "activities_total": 12,
         "best_assessment": null,
         "module_id": "m2-pointers-window"
@@ -618,7 +621,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 132
+    "xp_total": 140
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
@@ -626,6 +629,7 @@
     "work/m1-big-o-hashing/m1-two-sum.py",
     "work/m1-big-o-hashing/m1-valid-anagram.py",
     "work/m2-pointers-window/m2-fix-palindrome.py",
+    "work/m2-pointers-window/m2-fix-window.py",
     "work/m2-pointers-window/m2-max-sum-k.py",
     "work/m2-pointers-window/m2-valid-palindrome.py"
   ]
