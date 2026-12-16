@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T08:54:56Z",
+  "generated_at": "2026-12-16T09:04:45Z",
   "installation_id": "9ea109ec-cea7-40bd-995f-a4d165e1754d",
   "integrity_flags": [],
-  "log_head_hash": "971dd31c5b2b98ed1b511fb19653a512826c6b6750006cba04e69fe6b8deaf0b",
-  "log_head_seq": 35,
-  "previous_commit": "c20aa0d9447ebdbc6e175d40f81cd52b064eaf48",
-  "previous_snapshot_hash": "c4ab2f8bff210d221cba8064c096dfc96115b93cd551853b65293b45a681278d",
+  "log_head_hash": "e9a1438f990195f45461cf4c3d7ff35ba12dfbca23c865d296857e9a11f5f842",
+  "log_head_seq": 51,
+  "previous_commit": "2b27d4ad1ae88b646bed885c4e256575494bc291",
+  "previous_snapshot_hash": "ad72fcfdd0442197848a07001beedf0e697b1557bec75c64a8844cdaad3040d9",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "50b75030-a45c-4661-8aec-59a339b5ea19",
+  "snapshot_id": "52e3871e-6f60-4fda-8468-e8d931113a01",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -179,7 +179,7 @@
           },
           {
             "activity_id": "m2-fix-palindrome",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 2,
               "score": 2
@@ -215,7 +215,7 @@
           },
           {
             "activity_id": "m2-palindrome-cleanup",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -224,7 +224,7 @@
           },
           {
             "activity_id": "m2-predict-reverse",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -233,7 +233,7 @@
           },
           {
             "activity_id": "m2-valid-palindrome",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 2,
               "score": 2
@@ -242,7 +242,7 @@
           },
           {
             "activity_id": "m2-window-clues",
-            "attempts": 4,
+            "attempts": 6,
             "best_score": {
               "max": 1,
               "score": 1
@@ -252,7 +252,10 @@
         ],
         "activities_passed": 9,
         "activities_total": 12,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 7000,
+          "score": 6000
+        },
         "module_id": "m2-pointers-window"
       },
       {
@@ -624,7 +627,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 148
+    "xp_total": 152
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
